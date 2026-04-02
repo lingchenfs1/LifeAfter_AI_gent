@@ -1,0 +1,57 @@
+2026-04-01 12:27:02 | INFO | root | 日志系统初始化完成，日志文件: C:\Users\luo\Desktop\lifeafter\logs\app.log
+2026-04-01 12:27:02 | INFO | app.utils.config_loader | 配置加载成功: C:\Users\luo\Desktop\lifeafter\config\config.example.yaml
+2026-04-01 12:27:03 | INFO | app.core.window_manager | 已枚举到 12 个可见窗口
+2026-04-01 12:27:03 | INFO | app.gui.main_window | 窗口列表刷新完成，请手动选择目标窗口
+2026-04-01 12:27:14 | INFO | app.gui.main_window | 未选择窗口，进入监控状态演示模式
+2026-04-01 12:27:14 | INFO | app.gui.main_window | 监控状态已切换为：监控中
+2026-04-01 12:27:18 | INFO | app.gui.main_window | 当前高亮窗口: lifeafter - 文件资源管理器
+2026-04-01 12:27:19 | INFO | app.gui.main_window | 已选择目标窗口: lifeafter - 文件资源管理器 (hwnd=1182358)
+2026-04-01 12:27:22 | INFO | app.gui.main_window | 监控状态已切换为：监控中
+2026-04-01 12:27:24 | INFO | app.gui.main_window | 监控状态已切换为：已暂停
+2026-04-01 12:43:07 | INFO | root | 日志系统初始化完成，日志文件: C:\Users\luo\Desktop\lifeafter\logs\app.log
+2026-04-01 12:43:07 | INFO | app.utils.config_loader | 配置加载成功: C:\Users\luo\Desktop\lifeafter\config\config.example.yaml
+2026-04-01 12:43:07 | INFO | app.core.window_manager | 已枚举到 13 个可见窗口
+2026-04-01 12:43:07 | INFO | app.gui.main_window | 窗口列表刷新完成，请手动选择目标窗口
+2026-04-01 12:43:15 | INFO | app.gui.main_window | 当前高亮窗口: lifeafter - 文件资源管理器
+2026-04-01 12:43:15 | INFO | app.gui.main_window | 当前高亮窗口: com.fn-sync-client.app-siw
+2026-04-01 12:43:54 | INFO | app.gui.main_window | 当前高亮窗口: 锐评明日之后无人机，从夯到拉一共五个等级（第二期）。_明日之后 - Google Chrome
+2026-04-01 12:43:56 | INFO | app.gui.main_window | 当前高亮窗口: 锐评明日之后无人机，从夯到拉一共五个等级（第二期）。_明日之后 - Google Chrome
+2026-04-01 12:43:56 | INFO | app.gui.main_window | 当前高亮窗口: 锐评明日之后无人机，从夯到拉一共五个等级（第二期）。_明日之后 - Google Chrome
+2026-04-01 12:43:56 | INFO | app.gui.main_window | 当前高亮窗口: 锐评明日之后无人机，从夯到拉一共五个等级（第二期）。_明日之后 - Google Chrome
+2026-04-01 12:43:56 | INFO | app.gui.main_window | 当前高亮窗口: 锐评明日之后无人机，从夯到拉一共五个等级（第二期）。_明日之后 - Google Chrome
+2026-04-01 12:43:56 | INFO | app.gui.main_window | 当前高亮窗口: 锐评明日之后无人机，从夯到拉一共五个等级（第二期）。_明日之后 - Google Chrome
+2026-04-01 12:43:56 | INFO | app.gui.main_window | 当前高亮窗口: 锐评明日之后无人机，从夯到拉一共五个等级（第二期）。_明日之后 - Google Chrome
+2026-04-01 12:43:56 | INFO | app.gui.main_window | 当前高亮窗口: 设置
+2026-04-01 12:43:56 | INFO | app.gui.main_window | 当前高亮窗口: 设置
+2026-04-01 12:43:56 | INFO | app.core.window_manager | 已枚举到 12 个可见窗口
+2026-04-01 12:43:56 | INFO | app.gui.main_window | 窗口列表刷新完成，请手动选择目标窗口
+2026-04-01 12:44:00 | INFO | app.gui.main_window | 当前高亮窗口: 凌晨ಯ - 卢克港 - 明日之后
+2026-04-01 12:44:10 | INFO | app.gui.main_window | 已选择目标窗口: 凌晨ಯ - 卢克港 - 明日之后 (hwnd=4065974)
+2026-04-01 12:44:14 | INFO | app.gui.main_window | Monitor service rebuilt, provider=fake, scan_interval=1.00s
+2026-04-01 12:44:14 | INFO | app.core.screen_capture | 截图完成: left=100 top=100 width=600 height=300
+2026-04-01 12:44:14 | INFO | FakeOCRProvider | Fake OCR returned sample text, call=1, region=600x300
+2026-04-01 12:44:14 | INFO | app.gui.main_window | 测试 OCR 完成
+2026-04-01 12:45:41 | INFO | app.gui.main_window | Monitor service rebuilt, provider=fake, scan_interval=1.00s
+2026-04-01 12:45:41 | INFO | app.core.screen_capture | 截图完成: left=100 top=100 width=600 height=300
+2026-04-01 12:45:41 | INFO | FakeOCRProvider | Fake OCR returned sample text, call=1, region=600x300
+2026-04-01 12:45:41 | INFO | app.gui.main_window | 测试 OCR 完成
+2026-04-01 12:45:57 | INFO | app.utils.config_loader | 配置保存成功: C:\Users\luo\Desktop\lifeafter\config\config.example.yaml
+2026-04-01 12:45:57 | INFO | app.gui.main_window | Monitor service rebuilt, provider=fake, scan_interval=1.00s
+2026-04-01 12:45:57 | INFO | app.gui.main_window | 配置已保存，聊天框区域已更新
+2026-04-01 12:45:59 | INFO | app.gui.main_window | Monitor service rebuilt, provider=fake, scan_interval=1.00s
+2026-04-01 12:45:59 | INFO | app.core.screen_capture | 截图完成: left=1000 top=1000 width=600 height=300
+2026-04-01 12:45:59 | INFO | FakeOCRProvider | Fake OCR returned sample text, call=1, region=600x300
+2026-04-01 12:45:59 | INFO | app.gui.main_window | 测试 OCR 完成
+2026-04-01 12:59:06 | INFO | app.gui.main_window | 当前高亮窗口: 凌晨ಯ - 卢克港 - 明日之后
+2026-04-01 12:59:06 | INFO | app.gui.main_window | 当前高亮窗口: 凌晨ಯ - 卢克港 - 明日之后
+2026-04-01 12:59:06 | INFO | app.gui.main_window | 当前高亮窗口: 凌晨ಯ - 卢克港 - 明日之后
+2026-04-01 12:59:06 | INFO | app.gui.main_window | 当前高亮窗口: 凌晨ಯ - 卢克港 - 明日之后
+2026-04-01 12:59:06 | INFO | app.gui.main_window | 当前高亮窗口: 凌晨ಯ - 卢克港 - 明日之后
+2026-04-01 12:59:06 | INFO | app.gui.main_window | 当前高亮窗口: 凌晨ಯ - 卢克港 - 明日之后
+2026-04-01 12:59:06 | INFO | app.core.window_manager | 已枚举到 12 个可见窗口
+2026-04-01 12:59:06 | INFO | app.gui.main_window | 窗口列表刷新完成，请手动选择目标窗口
+2026-04-02 12:32:04 | INFO | root | 日志系统初始化完成，日志文件: C:\Users\luo\Desktop\lifeafter\logs\app.log
+2026-04-02 12:32:04 | INFO | app.utils.config_loader | 配置加载成功: C:\Users\luo\Desktop\lifeafter\config\config.example.yaml
+2026-04-02 12:32:04 | INFO | app.gui.main_window | 尝试根据配置匹配目标窗口关键字: 凌晨ಯ - 卢克港 - 明日之后
+2026-04-02 12:32:06 | INFO | app.core.window_manager | 已枚举到 13 个可见窗口
+2026-04-02 12:32:06 | INFO | app.gui.main_window | 窗口列表刷新完成，请手动选择目标窗口

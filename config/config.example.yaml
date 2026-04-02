@@ -1,0 +1,27 @@
+app:
+  scan_interval_sec: 1.0
+  cooldown_sec: 10
+  recent_message_cache_size: 100
+  max_context_lines: 8
+game:
+  window_title_keyword: 凌晨ಯ - 卢克港 - 明日之后
+  chat_hotkey: enter
+  send_hotkey: enter
+chat_region:
+  left: 1000
+  top: 1000
+  width: 600
+  height: 300
+identity:
+  nicknames:
+  - 我的昵称
+  - 帮主
+clawbot:
+  enabled: false
+  base_url: http://127.0.0.1:3000
+  api_key: ''
+  model: default
+ocr:
+  provider: fake
+  language: ch
+  use_angle_cls: true
